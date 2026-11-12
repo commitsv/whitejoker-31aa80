@@ -8,7 +8,7 @@
 
 <p align="center">
   <i>not a developer. a multiplier.</i><br/>
-  <i>I find the good stuff in open source, remix it, and ship it forward.</i>
+  <i>open source is my home ground — I build with it, learn from it, and give back to it.</i>
 </p>
 
 <p align="center">
