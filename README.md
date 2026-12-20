@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=7C3AED&center=true&vCenter=true&random=false&width=900&lines=%F0%9F%94%A5+Obsessed+with+Open+Source;Shipped+by+code+that+writes+itself;Contributor+energy%2C+24%2F7;They+ask+how.+I+ask+why+not." alt="Typing SVG" />
 
-<h3 align="center">hey, I'm <b>Sharad</b> 👋</h3>
+<h3 align="center">hey, welcome 👋</h3>
 
 <p align="center">
   <i>not a developer. a multiplier.</i><br/>
@@ -74,28 +74,8 @@ Some people collect stamps. I collect **`git clone` URLs.**
 
 ---
 
-## 📊 receipts
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sharadvc&show_icons=true&theme=radical&hide_border=true&hide_title=true" alt="GitHub stats"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sharadvc&hide_border=true&background=0D1117&ring=7C3AED&fire=F59E0B" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sharadvc&bg_color=0D1117&color=7C3AED&line=10B981&point=F59E0B&hide_border=true" alt="activity graph"/>
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sharadvc&color=7C3AED&style=for-the-badge" alt="profile views"/>
-</p>
 
 <h3 align="center">
   <i>"first they ignore you, then they star you."</i> ⭐
 </h3>
 
-<!-- visitor count is rising. suspiciously fast. don't ask. -->
