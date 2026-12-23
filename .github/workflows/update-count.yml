@@ -22,8 +22,8 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          count=$(gh api 'search/issues?q=type:pr+author:sharadvc+is:merged&per_page=100' --paginate \
-            --jq '.items[] | .repository_url' | grep -vi '/repos/sharadvc/' | wc -l | tr -d ' ')
+          count=$(gh api 'search/issues?q=type:pr+author:commitsv+is:merged&per_page=100' --paginate \
+            --jq '.items[] | .repository_url' | grep -vi '/repos/commitsv/' | wc -l | tr -d ' ')
           echo "merged into others' repos: $count"
           if [ "$count" -gt 0 ]; then
             sed -i -E "s|\*\*[0-9]+ merged\*\*|**${count} merged**|" README.md
