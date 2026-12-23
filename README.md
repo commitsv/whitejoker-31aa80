@@ -4,16 +4,13 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=7C3AED&center=true&vCenter=true&random=false&width=900&lines=%F0%9F%94%A5+Obsessed+with+Open+Source;Shipped+by+code+that+writes+itself;Contributor+energy%2C+24%2F7;They+ask+how.+I+ask+why+not." alt="Typing SVG" />
 
-<h3 align="center">hey, welcome 👋</h3>
+<h3 align="center">white joker</h3>
 
 <p align="center">
   <i>not a developer. a multiplier.</i><br/>
   <i>open source is my home ground — I build with it, learn from it, and give back to it.</i>
 </p>
 
-<p align="center">
-  🔥 <b>117 merged PRs</b> — <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Asharadvc+-user%3Asharadvc">see every one of them</a>
-</p>
 
 <p align="center">
   <a href="#"><img src="https://img.shields.io/badge/obsession-open_source-7C3AED?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="open source obsession"/></a>
